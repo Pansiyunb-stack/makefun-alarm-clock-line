@@ -5,14 +5,17 @@ mutter at your alarm clock when it rings and you absolutely do not
 want to get up. No explanation, no code block.
 
 Draft thinking, kept here so the choice is auditable:
-- The funniest alarm-clock lines are negotiations, not complaints:
-  the sleeper treats the clock like a person who can be bribed.
-- Specific beats generic. "Five more minutes" is what everyone
-  writes; a concrete promise nobody keeps is more recognizable.
-- The bargain should escalate in one breath: snooze now, and in
-  exchange a wildly unrealistic future version of yourself appears.
-- Ending on the clock's imagined silence keeps it one muttered
-  line instead of a two-person dialogue.
+- First draft promised tomorrow-me would wake at six, run, and
+  own matching socks. It read a bit too awake and list-like: a
+  half-asleep person does not pitch self-improvement, they haggle
+  with the clock itself, right now, in the dark.
+- Revision: open mid-mumble ("Mmm, deal:") so it sounds bargained
+  through a pillow, then offer the clock things a clock would
+  actually want -- fresh batteries, a public reputation for being
+  accurate -- which is funnier than promising it a better human.
+- End by retracting the usual threat ("stop threatening you with
+  the wall") so the bribe escalates from gift to flattery to a
+  peace treaty, all in one breath, for nine specific minutes.
 - Keep it under 160 characters and free of hashtags or URLs so it
   reads like something actually mumbled into a pillow.
 
@@ -23,8 +26,8 @@ it, creating the output directory when it does not exist yet.
 from pathlib import Path
 
 LINE = (
-    "Snooze me twice and I swear tomorrow-me wakes up at six, "
-    "goes for a run, and becomes a person who owns matching socks."
+    "Mmm, deal: nine more minutes and I'll give you fresh batteries, "
+    "call you accurate in public, and stop threatening you with the wall."
 )
 
 
